@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Browse — url date active blocklists</title>
+<meta name="description" content="Browse active domains by category with a live DNS check.">
+<meta name="theme-color" content="#05070e">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body id="cat-root">
+
+<header class="site-header">
+  <div class="wrap inner">
+    <a class="brand" href="./">
+      <img src="assets/logo.svg" alt="" width="28" height="28">
+      <span class="grad full">urldate</span>
+    </a>
+    <nav class="nav">
+      <a href="index.html" class="hide-sm">Home</a>
+      <a href="index.html#categories" class="hide-sm">Categories</a>
+      <a href="about.html">About</a>
+      <a class="ghost" href="https://github.com/urldate/active-blocklists">GitHub ↗</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap" style="padding-top:28px">
+  <div class="crumbs">
+    <a href="index.html">Home</a><span>/</span>
+    <a href="index.html#categories">Categories</a><span>/</span>
+    <span id="cat-crumb">…</span>
+  </div>
+
+  <div class="browse-head">
+    <span class="card-emoji" id="cat-emoji">📁</span>
+    <div>
+      <h1 id="cat-title">…</h1>
+      <p class="browse-sub"><b id="cat-count">—</b> active domains · <span id="cat-desc"></span></p>
+    </div>
+  </div>
+
+  <div class="toolbar">
+    <div class="searchwrap">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.2-3.2"/></svg>
+      <input id="cat-search" type="search" placeholder="Search this list…" autocomplete="off" spellcheck="false" aria-label="Search this list">
+    </div>
+    <label class="switch"><input type="checkbox" id="auto-check" checked> Live check</label>
+    <label class="switch"><input type="checkbox" id="hide-dead" checked> Remove dead</label>
+    <button class="btn" id="recheck" title="Clear the DNS cache and check visible rows again">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.6-6.4"/><path d="M21 3v6h-6"/></svg>
+      Re-check
+    </button>
+    <button class="btn" id="load-all">Load all</button>
+  </div>
+
+  <div class="runbar" id="runbar"></div>
+
+  <div class="list" id="list"></div>
+  <div class="sentinel" id="sentinel">Loading…</div>
+
+  <div class="note" style="margin-top:26px">
+    Domains are shown as text on purpose — these lists contain malware, phishing and scam infrastructure, so
+    nothing here is clickable. “Live” means the domain currently resolves in DNS, not that the site is safe.
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <strong style="color:var(--text)">urldate</strong><br>
+        Active domain blocklists for research and defensive filtering.
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/urldate/active-blocklists">GitHub repository</a>
+        <a href="about.html">About &amp; sources</a>
+        <a id="raw-link" href="https://github.com/urldate/active-blocklists/tree/main/active">Raw txt file</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> urldate · Educational use only</span>
+      <span>Live checks run in your browser via DNS-over-HTTPS</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>

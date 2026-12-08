@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>url date — active domain blocklists</title>
+<meta name="description" content="A browsable directory of active, DNS-verified domain blocklists across 20 categories — malware, phishing, piracy, ads, tracking and more. Educational and defensive use only.">
+<meta name="theme-color" content="#05070e">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap inner">
+    <a class="brand" href="./">
+      <img src="assets/logo.svg" alt="" width="28" height="28">
+      <span class="grad full">urldate</span>
+    </a>
+    <nav class="nav">
+      <a href="index.html" class="active">Home</a>
+      <a href="#categories" class="hide-sm">Categories</a>
+      <a href="about.html">About</a>
+      <a class="ghost" href="https://github.com/urldate/active-blocklists">GitHub ↗</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Open domain intelligence</p>
+      <h1>Blocklists that are<br><span class="grad">actually alive.</span></h1>
+      <p class="lede">
+        <b id="hero-domains">4,394,157</b> domains across <b id="hero-cats">20</b> categories, every one of them
+        resolved in DNS at scan time. Browse the collection, search it, and re-check any entry live in your browser.
+      </p>
+
+      <div class="searchwrap">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.2-3.2"/></svg>
+        <input id="search" type="search" placeholder="Filter categories — malware, piracy, ads, gambling…" autocomplete="off" spellcheck="false" aria-label="Filter categories">
+        <kbd>/</kbd>
+      </div>
+
+      <div class="stats">
+        <div class="stat"><b id="stat-domains">—</b><span>Active domains</span></div>
+        <div class="stat"><b id="stat-cats">—</b><span>Categories</span></div>
+        <div class="stat"><b id="stat-date">—</b><span>Last scan</span></div>
+        <div class="stat"><b>DNS</b><span>Live check</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="categories">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Browse categories</h2>
+        <p>Only domains that still answer a DNS query are listed.</p>
+      </div>
+      <div class="grid" id="grid">
+        <div class="skel" style="height:170px"></div>
+        <div class="skel" style="height:170px"></div>
+        <div class="skel" style="height:170px"></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <h2>How this works</h2>
+        <p>No server, no tracking, no API keys.</p>
+      </div>
+      <div class="grid">
+        <div class="card" style="--accent:#22d3ee">
+          <div class="card-top"><span class="card-emoji">🧹</span><span class="card-title">Cleaned at source</span></div>
+          <p class="card-desc">Public blocklists are merged, lowercased and de-duplicated globally, so the same domain never appears twice.</p>
+        </div>
+        <div class="card" style="--accent:#34d399">
+          <div class="card-top"><span class="card-emoji">📡</span><span class="card-title">DNS verified</span></div>
+          <p class="card-desc">Each domain was queried directly. NXDOMAIN, empty answers and timeouts were dropped before publishing.</p>
+        </div>
+        <div class="card" style="--accent:#a855f7">
+          <div class="card-top"><span class="card-emoji">🔄</span><span class="card-title">Checked again, live</span></div>
+          <p class="card-desc">In any list, entries are re-resolved as they scroll into view. Dead domains are removed from the view.</p>
+        </div>
+      </div>
+
+      <div class="note">
+        <strong>Read this first.</strong> These lists document publicly reported malicious, censored and infringing
+        domains for research and filtering. Domain names are shown as plain text and are intentionally not
+        clickable — do not visit them. Nothing here is a recommendation to access the content.
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <strong style="color:var(--text)">urldate</strong><br>
+        Active domain blocklists for research and defensive filtering.
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/urldate/active-blocklists">GitHub repository</a>
+        <a href="about.html">About &amp; sources</a>
+        <a href="https://github.com/urldate/active-blocklists/tree/main/active">Raw txt files</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> urldate · Educational use only</span>
+      <span>Data: public blocklists · Snapshot <span id="foot-date">2026-12-09</span></span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>

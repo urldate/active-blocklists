@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="urldate logo">
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="52%" stop-color="#101a33"/>
+      <stop offset="100%" stop-color="#1b0f31"/>
+    </linearGradient>
+    <linearGradient id="mark" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="48%" stop-color="#67e8f9"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity=".9"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity=".35"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity=".55"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity=".55"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <filter id="dotGlow" x="-200%" y="-200%" width="500%" height="500%">
+      <feGaussianBlur stdDeviation="7" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="tileClip">
+      <rect x="24" y="24" width="464" height="464" rx="108"/>
+    </clipPath>
+  </defs>
+
+  <rect x="24" y="24" width="464" height="464" rx="108" fill="url(#tile)"/>
+
+  <g clip-path="url(#tileClip)">
+    <ellipse cx="120" cy="80" rx="200" ry="170" fill="url(#glowA)"/>
+    <ellipse cx="430" cy="450" rx="210" ry="190" fill="url(#glowB)"/>
+    <path d="M-20 150H540M-20 360H540M150 -20V540M362 -20V540" stroke="#1e293b" stroke-width="1" stroke-opacity=".55"/>
+  </g>
+
+  <circle cx="256" cy="250" r="185" fill="none" stroke="url(#ring)" stroke-width="3" stroke-opacity=".55"
+          stroke-dasharray="330 830" transform="rotate(-125 256 250)"/>
+
+  <path d="M168 140V268C168 329 207 362 256 362C305 362 344 329 344 268V140"
+        fill="none" stroke="#000000" stroke-opacity=".55" stroke-width="56"
+        stroke-linecap="round" stroke-linejoin="round" filter="url(#blur)" transform="translate(0 10)"/>
+
+  <path d="M168 140V268C168 329 207 362 256 362C305 362 344 329 344 268V140"
+        fill="none" stroke="url(#mark)" stroke-width="52"
+        stroke-linecap="round" stroke-linejoin="round"/>
+
+  <circle cx="348" cy="90" r="12" fill="#67e8f9" filter="url(#dotGlow)"/>
+</svg>

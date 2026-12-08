@@ -11,6 +11,11 @@ domains that are commonly classified as blocked, malicious, censored or infringi
 students, researchers, security analysts and network administrators can study how
 blocklists are built and how fast such domains disappear.
 
+<p align="center">
+  <a href="https://urldate.github.io/active-blocklists/"><b>🌐 Open the browsable directory →</b></a><br>
+  <sub>Search by category and re-check any domain live in your browser (DNS-over-HTTPS).</sub>
+</p>
+
 > **Only the active lists are published here.** Each file contains just the domains that
 > still resolved in DNS at the time of the last scan. Dead, expired and non-resolving
 > entries - and the raw/all-domain collection - are intentionally **not** included in this

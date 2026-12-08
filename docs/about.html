@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About — url date active blocklists</title>
+<meta name="description" content="How the active blocklists are collected, cleaned and verified, where the data comes from, and what it may and may not be used for.">
+<meta name="theme-color" content="#05070e">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap inner">
+    <a class="brand" href="./">
+      <img src="assets/logo.svg" alt="" width="28" height="28">
+      <span class="grad full">urldate</span>
+    </a>
+    <nav class="nav">
+      <a href="index.html" class="hide-sm">Home</a>
+      <a href="index.html#categories" class="hide-sm">Categories</a>
+      <a href="about.html" class="active">About</a>
+      <a class="ghost" href="https://github.com/urldate/active-blocklists">GitHub ↗</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap" style="padding-top:34px">
+  <p class="eyebrow">About the collection</p>
+  <h1 style="font-size:clamp(1.8rem,3.6vw,2.6rem);max-width:24ch">Blocklists, cleaned and measured.</h1>
+  <p class="lede" style="max-width:62ch">
+    This site is a browsable front end for the
+    <a href="https://github.com/urldate/active-blocklists">urldate/active-blocklists</a> dataset: public domain
+    blocklists merged into one de-duplicated collection, filtered down to the domains that still resolve in DNS.
+  </p>
+
+  <div class="prose">
+    <h2>What counts as “active”</h2>
+    <p>
+      Every domain was queried directly against a public DNS resolver. A domain is kept only when the lookup
+      returned an address record. Replies of <code>NXDOMAIN</code>, empty answers, server failures and timeouts
+      were treated as inactive and removed before anything was published. Because this is a snapshot, a domain
+      can disappear or return at any time — which is exactly why each page re-checks entries as you scroll.
+    </p>
+
+    <h2>How the live check works</h2>
+    <p>
+      The browser sends a DNS-over-HTTPS query to a public resolver and reads the answer. Nothing is proxied
+      through this site, no domain is ever requested over HTTP, and no results leave your machine except the
+      lookup itself. When an entry no longer resolves it is marked <em>dead</em> and removed from the view.
+      Only domains that have actually scrolled into view are checked, so a page with a million rows does not
+      start a million lookups.
+    </p>
+
+    <div class="note">
+      “Live” only means the name resolves. A live domain may still be malicious, malicious content may be
+      served from a dead-looking host, and a dead domain can return tomorrow.
+    </div>
+
+    <h2>Sources</h2>
+    <p>The collection is assembled from openly published blocklists. Credit belongs to their maintainers:</p>
+    <ul>
+      <li><a href="https://dsi.ut-capitole.fr/blacklists/">UT1 / Université Toulouse 1 Capitole blacklists</a> — category archive</li>
+      <li><a href="https://github.com/blocklistproject/Lists">The Block List Project</a> — ads, tracking, malware, piracy, scam</li>
+      <li><a href="https://github.com/StevenBlack/hosts">StevenBlack/hosts</a> — unified hosts</li>
+      <li><a href="https://github.com/AdguardTeam/AdguardFilters">AdGuard DNS filter</a>, <a href="https://easylist.to/">EasyList</a>, <a href="https://oisd.nl/">OISD</a>, <a href="https://pgl.yoyo.org/adservers/">Peter Lowe</a></li>
+      <li><a href="https://urlhaus.abuse.ch/">URLhaus</a> (via the malware-filter mirror) and <a href="https://phishing.army/">Phishing Army</a></li>
+      <li><a href="https://github.com/hagezi/dns-blocklists">hagezi/dns-blocklists</a></li>
+      <li><a href="https://github.com/emtee40/piracy-blocklists-NextDNS">emtee40/piracy-blocklists-NextDNS</a> and <a href="https://github.com/ezoblocker/ezoblocker.app">ezoblocker</a></li>
+      <li><a href="https://github.com/armanlife/iran-blocked-domains">armanlife/iran-blocked-domains</a></li>
+    </ul>
+
+    <h2>Format</h2>
+    <p>
+      Each category is published as a plain text file with one domain per line, UTF-8, no comments and no hosts
+      prefixes. The same domain never appears twice in the merged collection. Files live in the
+      <a href="https://github.com/urldate/active-blocklists/tree/main/active">active/</a> folder of the repository
+      and can be fetched raw for use in a DNS filter, Pi-hole, AdGuard Home or your own tooling.
+    </p>
+
+    <h2>Permitted use</h2>
+    <ul>
+      <li>Research on malware, censorship, piracy and advertising ecosystems</li>
+      <li>Defensive DNS filtering and network hygiene</li>
+      <li>Testing resolvers, filters and reporting pipelines</li>
+    </ul>
+
+    <h2>Not permitted</h2>
+    <ul>
+      <li>Using the lists to attack, harass or defame anyone</li>
+      <li>Treating inclusion as proof that an operator is a criminal</li>
+      <li>Visiting listed domains — many are actively harmful</li>
+    </ul>
+
+    <h2>Removing an entry</h2>
+    <p>
+      If a domain is listed incorrectly, open an issue on the
+      <a href="https://github.com/urldate/active-blocklists/issues">repository</a> with the domain and the reason.
+      Entries are reviewed against the upstream source that supplied them.
+    </p>
+
+    <div class="pill-row">
+      <span class="pill">Educational use only</span>
+      <span class="pill">No tracking · no cookies</span>
+      <span class="pill">Static site · GitHub Pages</span>
+      <span class="pill">DNS-over-HTTPS live checks</span>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <strong style="color:var(--text)">urldate</strong><br>
+        Active domain blocklists for research and defensive filtering.
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/urldate/active-blocklists">GitHub repository</a>
+        <a href="index.html">Home</a>
+        <a href="https://github.com/urldate/active-blocklists/tree/main/active">Raw txt files</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> urldate · Educational use only</span>
+      <span>Source data: public blocklists</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>

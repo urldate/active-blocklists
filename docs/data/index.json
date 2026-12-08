@@ -1,0 +1,385 @@
+{
+ "generated": "2026-12-09",
+ "total": 4394157,
+ "chunk_size": 20000,
+ "categories": [
+  {
+   "slug": "ads",
+   "title": "Ads & Adware",
+   "emoji": "📢",
+   "accent": "#f59e0b",
+   "desc": "Ad servers, popup networks and adware domains.",
+   "keywords": [
+    "adserver",
+    "banner",
+    "adtech"
+   ],
+   "count": 426019,
+   "chunks": 22,
+   "samples": [
+    "0--4.com",
+    "0b915ef367.2ccbdf54e8.com",
+    "121core.com"
+   ]
+  },
+  {
+   "slug": "adult",
+   "title": "Adult Content",
+   "emoji": "🔞",
+   "accent": "#f472b6",
+   "desc": "Pornography and adult-content domains.",
+   "keywords": [
+    "porn",
+    "xxx",
+    "nsfw"
+   ],
+   "count": 908032,
+   "chunks": 46,
+   "samples": [
+    "0----q.tumblr.com",
+    "095yy.com",
+    "1111modbe.cyou"
+   ]
+  },
+  {
+   "slug": "crypto-mining",
+   "title": "Crypto Mining",
+   "emoji": "⚡",
+   "accent": "#facc15",
+   "desc": "In-browser miners and mining-pool hosts.",
+   "keywords": [
+    "miner",
+    "coinhive",
+    "pool"
+   ],
+   "count": 149,
+   "chunks": 1,
+   "samples": [
+    "acbp0020171456.page.tl",
+    "jqcdn2.herokuapp.com",
+    "s05.hostcontent.live"
+   ]
+  },
+  {
+   "slug": "downloads",
+   "title": "Direct Download",
+   "emoji": "⬇️",
+   "accent": "#38bdf8",
+   "desc": "Direct-download portals used for pirated media.",
+   "keywords": [
+    "ddl",
+    "download",
+    "warez"
+   ],
+   "count": 3114,
+   "chunks": 1,
+   "samples": [
+    "123rf.com",
+    "zonafapdgg.blogspot.com.cy",
+    "zorbabes.blogspot.co.nz"
+   ]
+  },
+  {
+   "slug": "drugs",
+   "title": "Drugs & Narcotics",
+   "emoji": "💊",
+   "accent": "#fb7185",
+   "desc": "Online pharmacies and narcotics marketplaces.",
+   "keywords": [
+    "pharmacy",
+    "narcotics"
+   ],
+   "count": 5608,
+   "chunks": 1,
+   "samples": [
+    "000host.totaocimall.com",
+    "harmonymind.com",
+    "systemheart.ru"
+   ]
+  },
+  {
+   "slug": "file-hosting",
+   "title": "File Hosting",
+   "emoji": "☁️",
+   "accent": "#60a5fa",
+   "desc": "One-click hosters used to share pirated files.",
+   "keywords": [
+    "hosting",
+    "upload",
+    "share"
+   ],
+   "count": 689,
+   "chunks": 1,
+   "samples": [
+    "11mbit.de",
+    "getfile.biz",
+    "quickshareit.com"
+   ]
+  },
+  {
+   "slug": "forums",
+   "title": "Forums & Boards",
+   "emoji": "💬",
+   "accent": "#94a3b8",
+   "desc": "Underground and warez discussion boards.",
+   "keywords": [
+    "forum",
+    "board",
+    "community"
+   ],
+   "count": 142,
+   "chunks": 1,
+   "samples": [
+    "123flashchat.com",
+    "forum-mp3.com",
+    "maque.free.fr"
+   ]
+  },
+  {
+   "slug": "gambling",
+   "title": "Gambling",
+   "emoji": "🎰",
+   "accent": "#34d399",
+   "desc": "Betting, casino and lottery sites.",
+   "keywords": [
+    "bet",
+    "casino",
+    "poker"
+   ],
+   "count": 342237,
+   "chunks": 18,
+   "samples": [
+    "0-8-07c.casino",
+    "0700s.com",
+    "10jili46.com"
+   ]
+  },
+  {
+   "slug": "government-censorship",
+   "title": "Government Censorship",
+   "emoji": "🏛️",
+   "accent": "#ef4444",
+   "desc": "Domains blocked by state-level censorship.",
+   "keywords": [
+    "censorship",
+    "iran",
+    "blocked"
+   ],
+   "count": 1115112,
+   "chunks": 56,
+   "samples": [
+    "0-00.lordfilm0.biz",
+    "030087017.shop",
+    "0775.casino"
+   ]
+  },
+  {
+   "slug": "leaks",
+   "title": "Leaks & Hacking",
+   "emoji": "🗂️",
+   "accent": "#a78bfa",
+   "desc": "Hacking and data-leak discussion sites.",
+   "keywords": [
+    "leak",
+    "hack",
+    "breach"
+   ],
+   "count": 101,
+   "chunks": 1,
+   "samples": [
+    "abu-passwords.com",
+    "girlscaught.com",
+    "passwordoutlet.com"
+   ]
+  },
+  {
+   "slug": "malware",
+   "title": "Malware & Botnets",
+   "emoji": "🦠",
+   "accent": "#f43f5e",
+   "desc": "Malware distribution, C2 and botnet infrastructure.",
+   "keywords": [
+    "malware",
+    "botnet",
+    "c2"
+   ],
+   "count": 1243609,
+   "chunks": 63,
+   "samples": [
+    "0-0-0.6te.net",
+    "027b6379c86d6c17.top",
+    "0571zxw.com"
+   ]
+  },
+  {
+   "slug": "movies",
+   "title": "Movie Streaming",
+   "emoji": "🎬",
+   "accent": "#818cf8",
+   "desc": "Illegal movie and series streaming sites.",
+   "keywords": [
+    "stream",
+    "movie",
+    "series"
+   ],
+   "count": 3586,
+   "chunks": 1,
+   "samples": [
+    "01234movies.email",
+    "hdlivemovies.com",
+    "radiokorea.com"
+   ]
+  },
+  {
+   "slug": "music",
+   "title": "Music Piracy",
+   "emoji": "🎵",
+   "accent": "#22d3ee",
+   "desc": "Unauthorised music streaming and download sites.",
+   "keywords": [
+    "music",
+    "mp3",
+    "audio"
+   ],
+   "count": 54,
+   "chunks": 1,
+   "samples": [
+    "94hiphop.com",
+    "me-4u.com",
+    "mp3juices3.cc"
+   ]
+  },
+  {
+   "slug": "phishing",
+   "title": "Phishing",
+   "emoji": "🎣",
+   "accent": "#fb923c",
+   "desc": "Confirmed phishing and credential-theft domains.",
+   "keywords": [
+    "phishing",
+    "credential",
+    "login"
+   ],
+   "count": 141393,
+   "chunks": 8,
+   "samples": [
+    "0002985647.weebly.com",
+    "69tattoo.com",
+    "adoptowealth.com"
+   ]
+  },
+  {
+   "slug": "piracy",
+   "title": "Piracy & Torrents",
+   "emoji": "🏴‍☠️",
+   "accent": "#c084fc",
+   "desc": "Trackers, indexers, DHT nodes and piracy proxies.",
+   "keywords": [
+    "torrent",
+    "tracker",
+    "dht"
+   ],
+   "count": 4875,
+   "chunks": 1,
+   "samples": [
+    "0.arenabg.com",
+    "iptvukservice.com",
+    "thepiratebay.asia"
+   ]
+  },
+  {
+   "slug": "ransomware",
+   "title": "Ransomware",
+   "emoji": "💀",
+   "accent": "#dc2626",
+   "desc": "Ransomware-related infrastructure.",
+   "keywords": [
+    "ransom",
+    "extortion",
+    "leak-site"
+   ],
+   "count": 49,
+   "chunks": 1,
+   "samples": [
+    "32kl2rwsjvqjeui7.onion.cab",
+    "d34fa.lasmeio.com",
+    "tdhyjfxltpj.pw"
+   ]
+  },
+  {
+   "slug": "scam",
+   "title": "Scams & Fraud",
+   "emoji": "🚨",
+   "accent": "#fbbf24",
+   "desc": "Fraud, fake-shop and scam domains.",
+   "keywords": [
+    "scam",
+    "fraud",
+    "fake-shop"
+   ],
+   "count": 6345,
+   "chunks": 1,
+   "samples": [
+    "007-dvd.com",
+    "eastsfvtoday.com",
+    "medicalcannadispensary.com"
+   ]
+  },
+  {
+   "slug": "social",
+   "title": "Social Media",
+   "emoji": "👥",
+   "accent": "#38bdf8",
+   "desc": "Social networks, optional to block.",
+   "keywords": [
+    "social",
+    "network"
+   ],
+   "count": 68223,
+   "chunks": 4,
+   "samples": [
+    "0-1.fb.me",
+    "acmawards.twitter.com",
+    "ads.parrysound.com"
+   ]
+  },
+  {
+   "slug": "software",
+   "title": "Software / Warez",
+   "emoji": "📦",
+   "accent": "#4ade80",
+   "desc": "Warez and cracked-software distribution sites.",
+   "keywords": [
+    "warez",
+    "crack",
+    "keygen"
+   ],
+   "count": 959,
+   "chunks": 1,
+   "samples": [
+    "01cinema.com",
+    "games4u.ws",
+    "softreflex.com"
+   ]
+  },
+  {
+   "slug": "tracking",
+   "title": "Tracking & Telemetry",
+   "emoji": "👁️",
+   "accent": "#a3e635",
+   "desc": "Analytics and cross-site tracking endpoints.",
+   "keywords": [
+    "tracker",
+    "analytics",
+    "telemetry"
+   ],
+   "count": 123861,
+   "chunks": 7,
+   "samples": [
+    "01009.wikihoster.de",
+    "a8clk.jlp-shop.jp",
+    "adlucent.net"
+   ]
+  }
+ ]
+}
