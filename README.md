@@ -1,4 +1,10 @@
+<div align="center">
+
+<img src="banner.svg" alt="urldate — active domain blocklists" width="100%">
+
 # Active Blocklists - Educational Reference
+
+</div>
 
 **This repository is published for educational and research purposes only.** It documents
 domains that are commonly classified as blocked, malicious, censored or infringing, so that
